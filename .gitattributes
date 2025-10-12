@@ -1,0 +1,11 @@
+# Treat all Jupyter notebooks as Python
+*.ipynb linguist-language=Python
+
+# Also count .py files normally
+*.py linguist-language=Python
+
+# Ignore non-code files that might skew results
+*.csv linguist-detectable=false
+*.h5 linguist-detectable=false
+*.zip linguist-detectable=false
+*.sav linguist-detectable=false
